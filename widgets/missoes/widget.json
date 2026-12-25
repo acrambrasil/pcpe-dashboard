@@ -1,0 +1,26 @@
+{
+ "skill": "f20da9d1.a73d2377",
+ "harness": "1.1",
+ "name": "Missões PCPE",
+ "prompt": "Widget do meu dashboard de estudo PCPE, com o branding do app: as missões do dia (agenda de estudo), com check em cada uma; ao tocar fora dos checks, abre o dashboard PCPE (o aplicativo), não a página do widget",
+ "look": {
+  "level": 3,
+  "style": "Lime progress slab",
+  "idea": "Quantas missões de estudo do dia já foram feitas",
+  "hero": "Feitas de total num bloco verde-limão",
+  "archetype": "color-coded list",
+  "palette": "preto do app, verde-limão, off-white",
+  "type": "default, hero bold, rows 13 over 13"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}

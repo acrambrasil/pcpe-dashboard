@@ -1,0 +1,26 @@
+{
+ "skill": "f20da9d1.e1a0787a",
+ "harness": "1.1",
+ "name": "Flashcards PCPE",
+ "prompt": "Widget do meu dashboard de estudo PCPE, com o branding do app: flashcards do dia (sessão da manhã e da noite, 75 cartas cada: 50 revisões + 25 novas, meta de 150)",
+ "look": {
+  "level": 3,
+  "style": "Lime ring",
+  "idea": "Quantas cartas de flashcard já fiz hoje",
+  "hero": "Cartas de hoje dentro de um anel verde-limão",
+  "archetype": "ring",
+  "palette": "preto do app, verde-limão, off-white",
+  "type": "default, hero bold"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}

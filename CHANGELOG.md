@@ -27,3 +27,4 @@ O histórico no GitHub começa em 25/12/2026. As mudanças anteriores estão res
 - bl01 reescrito: definição de saldo devedor e credor, depois como saber se é devedor e como saber se é credor (pela conta e pelo tipo da conta).
 - ad01 (Revogar) e ad02 (Anular) reescritos: definição primeiro, quem pode, efeito, prazo, o que não pode, exemplo.
 - bl02 reescrito: lista completa das contas de natureza devedora e credora, por grupo, com balancete de exemplo.
+- Questões de cálculo (Q40, Q59, Q60): os 5 cards por alternativa viraram 1 card cada, com a resposta, "a chave da questão" (o que faltou pensar), o raciocínio, de onde vêm as erradas e como não errar.

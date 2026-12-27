@@ -18,3 +18,7 @@ O histórico no GitHub começa em 25/12/2026. As mudanças anteriores estão res
 
 ## Outubro e novembro de 2026
 - Agenda de estudo com 1 assunto novo por dia, D0/D1/revisões espaçadas, simulados gerais (29/11 e 20/12), metas da semana com selo de urgência, manuais ilustrados das leis.
+
+## 27/12/2026
+- Contabilidade: card de resultados abrangentes (sp18) reescrito com a definição completa; card novo sp18b com a lista dos outros resultados abrangentes.
+- Contabilidade · Balancete: 4 cards novos (bl01–bl04): devedor e credor, natureza dos saldos, modelos de 2/4/6/8 colunas, regras do balancete.

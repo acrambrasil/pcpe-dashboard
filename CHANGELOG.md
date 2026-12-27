@@ -26,3 +26,4 @@ O histórico no GitHub começa em 25/12/2026. As mudanças anteriores estão res
 - Erros da PCPE 2023: 112 cards novos (ep02a…ep60e), um por alternativa ou item de cada questão errada (Q2, 5, 6, 9, 12, 15, 16, 20, 25, 26, 30, 34, 37, 40, 47–53, 58–60), com o porquê, "você marcou esta" e "como não confundir", com base nas justificativas oficiais da Cebraspe. Saíram 34 cards antigos que eles substituem (sp01–sp21 exceto sp13/sp18/sp18b, lc02 e 14 sd). Q49: gabarito oficial é B (natureza das contas); lc01 ganhou o aviso.
 - bl01 reescrito: definição de saldo devedor e credor, depois como saber se é devedor e como saber se é credor (pela conta e pelo tipo da conta).
 - ad01 (Revogar) e ad02 (Anular) reescritos: definição primeiro, quem pode, efeito, prazo, o que não pode, exemplo.
+- bl02 reescrito: lista completa das contas de natureza devedora e credora, por grupo, com balancete de exemplo.

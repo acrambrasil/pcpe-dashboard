@@ -28,3 +28,4 @@ O histórico no GitHub começa em 25/12/2026. As mudanças anteriores estão res
 - ad01 (Revogar) e ad02 (Anular) reescritos: definição primeiro, quem pode, efeito, prazo, o que não pode, exemplo.
 - bl02 reescrito: lista completa das contas de natureza devedora e credora, por grupo, com balancete de exemplo.
 - Questões de cálculo (Q40, Q59, Q60): os 5 cards por alternativa viraram 1 card cada, com a resposta, "a chave da questão" (o que faltou pensar), o raciocínio, de onde vêm as erradas e como não errar.
+- su21 e ep60: parte "E se pedir o contrário?" (erro máximo → amostra mínima, arredonda para cima; erro mínimo → amostra máxima, arredonda para baixo), com exemplos.
